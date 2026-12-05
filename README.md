@@ -1,5 +1,5 @@
 # 💫 About Me:
-A Fullstack Ruby Developer from Birmingham.
+A Fullstack Ruby Developer based in London.
 
 🌱 I'm currently working on CS50.
 
